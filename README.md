@@ -1,4 +1,4 @@
-# Lupi — Software Developer Portfolio
+# Haniful Fikri — Software Developer Portfolio
 
 Static, responsive, bilingual (English/Indonesian) portfolio built with HTML, CSS, and vanilla JavaScript.
 
